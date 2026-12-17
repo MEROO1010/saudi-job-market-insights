@@ -1,0 +1,73 @@
+skill_a,skill_b,postings_with_both
+Python,SQL,40
+SQL,Business Intelligence,38
+Arabic,English,34
+Python,APIs,30
+Power BI,Business Intelligence,28
+Business Intelligence,Dashboards,27
+AWS,Azure,27
+Python,Data Science,27
+Python,Machine Learning,26
+Python,Java,25
+Python,Docker,25
+SQL,Dashboards,25
+SQL,Power BI,24
+AWS,GCP,24
+Python,Dashboards,23
+SQL,Data Science,23
+Python,GCP,23
+SQL,Data Engineering,22
+Power BI,Dashboards,21
+Python,AWS,21
+Statistics,Data Science,21
+SQL,APIs,21
+Python,Statistics,20
+Dashboards,Statistics,20
+Python,Business Intelligence,20
+Azure,GCP,19
+Tableau,Business Intelligence,19
+SQL,ETL,18
+Dashboards,Data Analysis,18
+Machine Learning,Data Science,18
+Python,Data Engineering,18
+Docker,APIs,18
+Dashboards,Data Science,18
+SQL,Statistics,17
+SQL,Tableau,17
+Power BI,Tableau,17
+Python,LLMs,17
+Dashboards,Data Visualization,17
+Machine Learning,Statistics,16
+SQL,Data Visualization,16
+Excel,Dashboards,16
+Python,English,16
+Business Intelligence,Data Science,16
+Python,Kubernetes,16
+Business Intelligence,Data Analysis,15
+LLMs,APIs,15
+Excel,Business Intelligence,15
+SQL,Data Analysis,15
+Business Intelligence,Data Visualization,15
+Python,Power BI,15
+Python,Azure,15
+Docker,Kubernetes,14
+Java,APIs,14
+Python,Data Analysis,14
+SQL,Java,14
+SQL,dbt,14
+Power BI,Data Analysis,14
+Business Intelligence,Data Engineering,13
+SQL,AWS,13
+Business Intelligence,ETL,13
+GCP,APIs,13
+Python,Tableau,13
+ETL,Data Engineering,13
+SQL,Azure,13
+Business Intelligence,Statistics,13
+Statistics,Data Analysis,12
+SQL,GCP,12
+Power BI,Data Visualization,12
+Tableau,Dashboards,12
+Dashboards,Machine Learning,12
+Python,Git,12
+Machine Learning,APIs,12

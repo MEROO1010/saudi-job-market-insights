@@ -1,0 +1,44 @@
+skill,category,postings,share_of_postings_pct
+Python,Programming,96,32.2
+SQL,Programming,76,25.5
+APIs,Cloud & Data Engineering,62,20.8
+English,Languages,61,20.5
+Dashboards,BI & Reporting,60,20.1
+Business Intelligence,BI & Reporting,50,16.8
+Data Science,Analysis,46,15.4
+Machine Learning,AI / ML,40,13.4
+AWS,Cloud & Data Engineering,40,13.4
+Arabic,Languages,40,13.4
+Java,Programming,38,12.8
+GCP,Cloud & Data Engineering,36,12.1
+Statistics,Analysis,35,11.7
+Azure,Cloud & Data Engineering,33,11.1
+Docker,Cloud & Data Engineering,32,10.7
+Data Engineering,Analysis,31,10.4
+Power BI,BI & Reporting,29,9.7
+Kubernetes,Cloud & Data Engineering,28,9.4
+Data Analysis,Analysis,28,9.4
+ETL,Cloud & Data Engineering,25,8.4
+Excel,BI & Reporting,25,8.4
+LLMs,AI / ML,23,7.7
+Data Visualization,BI & Reporting,22,7.4
+Tableau,BI & Reporting,20,6.7
+Forecasting,Analysis,20,6.7
+Generative AI,AI / ML,18,6.0
+Git,Cloud & Data Engineering,18,6.0
+Kafka,Cloud & Data Engineering,16,5.4
+dbt,Cloud & Data Engineering,16,5.4
+JavaScript,Programming,16,5.4
+Spark,Cloud & Data Engineering,15,5.0
+Snowflake,Cloud & Data Engineering,14,4.7
+Airflow,Cloud & Data Engineering,14,4.7
+TensorFlow,AI / ML,12,4.0
+PyTorch,AI / ML,11,3.7
+Looker,BI & Reporting,10,3.4
+MLOps,AI / ML,10,3.4
+Deep Learning,AI / ML,8,2.7
+Scala,Programming,7,2.3
+NLP,AI / ML,7,2.3
+MATLAB,Programming,5,1.7
+Computer Vision,AI / ML,1,0.3
+scikit-learn,AI / ML,0,0.0

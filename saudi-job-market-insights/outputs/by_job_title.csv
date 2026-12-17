@@ -1,0 +1,45 @@
+job_title,postings,open_positions,median_salary_sar,mean_salary_sar,share_of_postings_pct
+Analyst,222,663,5000.0,5497.0,16.0
+Salesperson,188,608,4000.0,4451.0,13.6
+Manager,126,243,5020.0,5959.0,9.1
+Accountant,123,254,4500.0,4897.0,8.9
+Technician,97,214,5000.0,5013.0,7.0
+Switchboard Operator,74,258,4000.0,4394.0,5.3
+Engineer,70,104,7000.0,7292.0,5.0
+Receptionist,62,138,4000.0,4143.0,4.5
+Secretary,47,65,4300.0,4636.0,3.4
+Administrative Assistant,45,64,4000.0,4906.0,3.2
+Teacher/Trainer,34,95,5000.0,5085.0,2.5
+Driver,29,535,5000.0,5024.0,2.1
+HR Specialist,28,38,5000.0,6587.0,2.0
+Electrician,22,30,7000.0,6514.0,1.6
+Writer,22,65,4000.0,4451.0,1.6
+Artist,21,32,5500.0,6012.0,1.5
+Lawyer,18,26,5000.0,5139.0,1.3
+Clerk,17,137,4000.0,4336.0,1.2
+Dentist,14,32,6000.0,6250.0,1.0
+Developer,14,23,8000.0,8357.0,1.0
+Security Guard,11,107,4000.0,3790.0,0.8
+Pharmacist,11,26,7000.0,6500.0,0.8
+Auditor,10,41,5100.0,5478.0,0.7
+Debt Collector,8,15,4500.0,4688.0,0.6
+Chef,8,29,4500.0,4712.0,0.6
+Chemist,6,14,5562.5,5833.0,0.4
+Doctor,6,11,8000.0,8000.0,0.4
+Constructor,6,8,4000.0,4083.0,0.4
+Health Assistant,6,17,5000.0,4833.0,0.4
+Florist,5,6,4000.0,3780.0,0.4
+Carpenter,5,11,4000.0,4000.0,0.4
+CEO,4,6,8125.0,9312.0,0.3
+Real Estate Broker,4,4,4500.0,4300.0,0.3
+Worker,4,19,4000.0,4406.0,0.3
+Mechanic,4,14,5350.0,5100.0,0.3
+Barista,3,52,4000.0,4364.0,0.2
+Hair Stylist,3,6,3600.0,3700.0,0.2
+Pilot,2,100,35000.0,35000.0,0.1
+Translator,2,2,5000.0,5000.0,0.1
+Nurse,2,13,4500.0,4500.0,0.1
+Licensing Officer,1,2,4000.0,4000.0,0.1
+Lab Technician,1,5,5000.0,5000.0,0.1
+Scientist,1,1,4000.0,4000.0,0.1
+Tailor,1,30,4000.0,4000.0,0.1
