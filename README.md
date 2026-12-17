@@ -1,5 +1,19 @@
 # Saudi Job Market Insights
 
+python3 - << 'PY'
+import pathlib
+p = pathlib.Path("README.md")
+t = p.read_text()
+link = "\n**▶️ Live dashboard: https://saudi-job-market-insightsgit-ocunlezh2th5qh9hptvgcp.streamlit.app/**\n"
+if "Live dashboard" not in t:
+    t = t.replace("# Saudi Job Market Insights\n", "# Saudi Job Market Insights\n" + link, 1)
+    p.write_text(t)
+print("done")
+PY
+git add README.md
+git commit -m "Add live dashboard link to README"
+git push
+
 **Where are the jobs, which sectors pay more, and how much does experience matter?
 An analysis of 1,387 Saudi job postings (4,163 open positions) from the Jadarat platform.**
 
